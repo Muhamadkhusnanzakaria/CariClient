@@ -1,0 +1,4 @@
+body { background: #f5f7fa; }
+.card { border: 0; box-shadow: 0 2px 12px rgba(0,0,0,.045); }
+.table td, .table th { vertical-align: middle; }
+.required::after { content: " *"; color: #dc3545; }
